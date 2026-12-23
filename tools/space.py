@@ -17,7 +17,12 @@ def inventory():
     files.update({name: (root / "space" / name).read_bytes() for name in extra})
     files["README.md"] = files["README.md"].replace(b"../web/model.md", b"web/model.md")
     files[".gitignore"] = b"dist/\nnode_modules/\n__pycache__/\n*.pyc\n.env\n"
-    files[".gitattributes"] = b"* text=auto eol=lf\n"
+    # The Hub stores these two static runtime binaries in Git LFS.
+    files[".gitattributes"] = (
+        b"* text=auto eol=lf\n"
+        b"runtime/pyodide.asm.wasm filter=lfs diff=lfs merge=lfs -text\n"
+        b"runtime/python_stdlib.zip filter=lfs diff=lfs merge=lfs -text\n"
+    )
     if (root / "LICENSE").exists():
         files["LICENSE"] = (root / "LICENSE").read_bytes()
     files["SOURCE.sha256"] = "".join(
