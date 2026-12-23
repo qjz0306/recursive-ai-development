@@ -1,0 +1,31 @@
+name: Reproduce and test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  reference:
+    strategy:
+      matrix:
+        python: ["3.10", "3.12", "3.13"]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install . -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python examples/compare.py
+      - run: python -B tools/verify.py
+      - run: python tools/space.py --check
+      - run: node --check web/app.js
+      - name: Verify the static Space in WebAssembly
+        if: matrix.python == '3.12'
+        run: |
+          python tools/space.py --out space-build
+          cd space-build
+          npm ci --ignore-scripts
+          npm run build
+          node verify.mjs ../results

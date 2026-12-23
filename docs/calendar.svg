@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 469" role="img"><title>Output by deadline under B, One and two recursive plans</title><g font-family="Inter,Segoe UI,Arial,sans-serif">
+<rect x="0" y="0" width="1120" height="469" rx="22" fill="#122248"/>
+<text x="43" y="47" fill="#aebffb" font-size="15" font-weight="650" text-anchor="start">RECURSIVE AI DEVELOPMENT     /     192 SLOTS     /     SYNTHETIC CASE</text>
+<text x="43" y="102" fill="#ffffff" font-size="39" font-weight="650" text-anchor="start">Two paths to the same maximum</text>
+<text x="43" y="139" fill="#e9edff" font-size="21" font-weight="400" text-anchor="start">An extra adoption saves two compute units but delays the last release by four slots.</text>
+<rect x="45" y="176" width="15" height="15" rx="3" fill="#8ca7ff"/>
+<text x="69" y="190" fill="#e9edff" font-size="17" font-weight="400" text-anchor="start">Work + setup</text>
+<rect x="243" y="176" width="15" height="15" rx="3" fill="#ffcd79"/>
+<text x="267" y="190" fill="#e9edff" font-size="17" font-weight="400" text-anchor="start">Science during waits</text>
+<rect x="511" y="176" width="15" height="15" rx="3" fill="#50dac1"/>
+<text x="535" y="190" fill="#e9edff" font-size="17" font-weight="400" text-anchor="start">Science after final release</text>
+<text x="1075" y="190" fill="#aebffb" font-size="15" font-weight="600" text-anchor="end">OUTPUT</text>
+<text x="45" y="241" fill="#ffffff" font-size="19" font-weight="600" text-anchor="start">B</text>
+<rect x="211" y="218" width="4" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="215" y="218" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="223" y="218" width="16" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="239" y="218" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="247" y="218" width="36" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="283" y="218" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="291" y="218" width="64" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="355" y="218" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="363" y="218" width="100" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="463" y="218" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="471" y="218" width="508" height="31" rx="0" fill="#50dac1"/>
+<text x="725" y="240" fill="#0b3744" font-size="17" font-weight="600" text-anchor="middle">127 final slots</text>
+<text x="1075" y="241" fill="#ffffff" font-size="21" font-weight="600" text-anchor="end">792</text>
+<text x="45" y="292" fill="#ffffff" font-size="19" font-weight="600" text-anchor="start">One</text>
+<rect x="211" y="269" width="4" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="215" y="269" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="223" y="269" width="16" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="239" y="269" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="247" y="269" width="36" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="283" y="269" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="291" y="269" width="12" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="303" y="269" width="24" height="31" rx="0" fill="#ffcd79"/>
+<rect x="327" y="269" width="16" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="343" y="269" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="351" y="269" width="28" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="379" y="269" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="387" y="269" width="36" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="423" y="269" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="431" y="269" width="52" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="483" y="269" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="491" y="269" width="488" height="31" rx="0" fill="#50dac1"/>
+<text x="735" y="291" fill="#0b3744" font-size="17" font-weight="600" text-anchor="middle">122 final slots</text>
+<text x="1075" y="292" fill="#ffffff" font-size="21" font-weight="600" text-anchor="end">1,056</text>
+<text x="45" y="343" fill="#ffffff" font-size="19" font-weight="600" text-anchor="start">R · 2 adoptions</text>
+<rect x="211" y="320" width="4" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="215" y="320" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="223" y="320" width="16" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="239" y="320" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="247" y="320" width="12" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="259" y="320" width="24" height="31" rx="0" fill="#ffcd79"/>
+<rect x="283" y="320" width="12" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="295" y="320" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="303" y="320" width="24" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="327" y="320" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="335" y="320" width="36" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="371" y="320" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="379" y="320" width="12" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="391" y="320" width="24" height="31" rx="0" fill="#ffcd79"/>
+<rect x="415" y="320" width="24" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="439" y="320" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="447" y="320" width="36" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="483" y="320" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="491" y="320" width="44" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="535" y="320" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="543" y="320" width="436" height="31" rx="0" fill="#50dac1"/>
+<text x="761" y="342" fill="#0b3744" font-size="17" font-weight="600" text-anchor="middle">109 final slots</text>
+<text x="1075" y="343" fill="#ffffff" font-size="21" font-weight="600" text-anchor="end">1,107</text>
+<text x="45" y="394" fill="#ffffff" font-size="19" font-weight="600" text-anchor="start">R · 3 adoptions</text>
+<rect x="211" y="371" width="4" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="215" y="371" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="223" y="371" width="16" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="239" y="371" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="247" y="371" width="12" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="259" y="371" width="24" height="31" rx="0" fill="#ffcd79"/>
+<rect x="283" y="371" width="12" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="295" y="371" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="303" y="371" width="24" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="327" y="371" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="335" y="371" width="12" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="347" y="371" width="24" height="31" rx="0" fill="#ffcd79"/>
+<rect x="371" y="371" width="20" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="391" y="371" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="399" y="371" width="32" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="431" y="371" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="439" y="371" width="12" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="451" y="371" width="24" height="31" rx="0" fill="#ffcd79"/>
+<rect x="475" y="371" width="28" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="503" y="371" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="511" y="371" width="40" height="31" rx="0" fill="#8ca7ff"/>
+<rect x="551" y="371" width="8" height="31" rx="0" fill="#ffcd79"/>
+<rect x="559" y="371" width="420" height="31" rx="0" fill="#50dac1"/>
+<text x="769" y="393" fill="#0b3744" font-size="17" font-weight="600" text-anchor="middle">105 final slots</text>
+<text x="1075" y="394" fill="#ffffff" font-size="21" font-weight="600" text-anchor="end">1,107</text>
+<text x="211" y="440" fill="#b8c9f9" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<text x="339" y="440" fill="#b8c9f9" font-size="16" font-weight="400" text-anchor="middle">32</text>
+<text x="467" y="440" fill="#b8c9f9" font-size="16" font-weight="400" text-anchor="middle">64</text>
+<text x="595" y="440" fill="#b8c9f9" font-size="16" font-weight="400" text-anchor="middle">96</text>
+<text x="723" y="440" fill="#b8c9f9" font-size="16" font-weight="400" text-anchor="middle">128</text>
+<text x="851" y="440" fill="#b8c9f9" font-size="16" font-weight="400" text-anchor="middle">160</text>
+<text x="979" y="440" fill="#b8c9f9" font-size="16" font-weight="400" text-anchor="middle">192</text>
+<text x="45" y="440" fill="#b8c9f9" font-size="16" font-weight="400" text-anchor="start">Elapsed slots</text></g></svg>

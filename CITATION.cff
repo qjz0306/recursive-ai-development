@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this software when using the solver. Cite the version 3 working paper separately when discussing its model or results."
+title: "Recursive AI Development"
+type: software
+authors:
+  - family-names: Qu
+    given-names: Jinze
+version: "1.0.0"
+abstract: "Exact finite-horizon scheduling, optimal allocation sets and a simulator for the synthetic recursive development model."
+keywords:
+  - scheduling
+  - AI research
+  - resource allocation
+  - reproducibility
+
+license: MIT
+repository-code: https://github.com/qjz0306/recursive-ai-development
+url: https://huggingface.co/spaces/Qjz0306/recursive-ai-development-simulator

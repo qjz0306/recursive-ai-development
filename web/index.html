@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Recursive AI Development Simulator</title>
+  <meta name="description" content="Compare four ways to spend finite compute on scientific work and the tools that accelerate it. Explore every tied optimal allocation.">
+  <link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+  <script defer src="transport.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="./"><img src="icon.svg" width="34" height="34" alt="">Recursive AI <span>Development</span></a>
+  <div class="navlinks"><button id="learn">Model guide</button><a id="code" href="https://github.com/qjz0306/recursive-ai-development" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></div>
+</nav></header>
+<main class="wrap">
+  <section class="intro">
+    <svg id="wave" aria-hidden="true" viewBox="0 0 440 154"></svg>
+    <div class="eyebrow"><i></i> Interactive research simulator</div>
+    <h1>When should AI build its successor?</h1>
+    <p>Use compute for science or improve the tools that do it? See what changes when new versions can build the next one.</p>
+  </section>
+  <div class="cases"><div><label for="preset">Scenario</label><select id="preset"></select></div>
+    <span class="notice">Synthetic model · No real GPU calibration</span>
+  </div>
+  <noscript>Enable JavaScript to run this interactive calculator.</noscript>
+  <div class="layout">
+    <aside class="panel inputs">
+      <div class="line inputhead"><h2>Project inputs</h2><button id="reset"><span aria-hidden="true">↺</span> Reset</button></div>
+      <details open id="controls"><summary>Adjust parameters <span id="limitsSummary"></span></summary>
+        <div id="limits"></div>
+        <div class="controlgroup"><h3>Tool performance</h3><div id="tech"></div></div>
+        <div class="controlgroup"><h3>Delays &amp; costs</h3><div id="cost"></div>
+          <label for="q">Validation time</label>
+          <select id="q"><option value="0">None</option><option value="2">2 slots per upgrade</option><option value="-5">Increasing · 5i² cumulative</option></select>
+          <fieldset><legend>Science during adoption waits</legend><div class="seg">
+          <label><input type="radio" name="mode" value="open"><span>Open</span></label>
+          <label><input type="radio" name="mode" value="locked"><span>Locked</span></label>
+          </div></fieldset><p id="modehint" class="muted"></p>
+        </div>
+      </details>
+    </aside>
+    <section class="results" aria-label="Optimization results">
+      <div id="err" role="alert" hidden></div>
+      <div id="report" aria-busy="true">
+        <article class="panel compare">
+          <div class="line"><h2>Scientific output</h2><span id="live" role="status">Solving…</span></div>
+          <div class="metrics">
+            <div><div class="caption">Maximum output</div><strong id="score">—</strong><small>science units by the deadline</small></div>
+            <div><div class="caption">Recursive gain <span>R − B</span></div><strong class="blue" id="gain">—</strong><small id="lift"></small></div>
+          </div>
+          <div id="bars" aria-label="Select a strategy to inspect its optimal plans"></div>
+          <div class="callout"><span aria-hidden="true">↳</span><div id="insight"></div></div>
+        </article>
+        <article class="panel allocation" id="allocation">
+          <div class="line"><h2 id="planhead">Optimal allocations</h2><span id="badge"></span></div>
+          <p class="muted" id="explain"></p>
+          <div class="tablewrap"><table><thead><tr><th scope="col">Plan</th><th scope="col">Upgrades</th><th scope="col">Adoptions</th><th scope="col">Dev. units</th><th scope="col">Dev. share</th></tr></thead>
+            <tbody id="plans"></tbody></table></div>
+          <div id="pairnote"></div>
+          <div id="resource"></div>
+        </article>
+        <article class="panel calendar">
+          <div class="line"><h2>Project timeline</h2><button id="csv">Export CSV ↓</button></div>
+          <div class="line pathline"><span id="cuttext"></span><label id="chooser">Path <input type="number" min="1" id="path"> <span id="of"></span></label></div>
+          <div id="timeline"></div>
+          <div class="key" id="legend"></div>
+          <div class="detail" id="inspect"></div>
+          <details id="log"><summary>Full schedule</summary><div class="tablewrap"><table>
+            <thead><tr><th>Slots</th><th>Activity</th><th>Context</th><th>Output</th></tr></thead>
+            <tbody id="stages"></tbody></table></div></details>
+        </article>
+      </div>
+    </section>
+  </div>
+  <footer><span>Finite-horizon scheduling · Working paper v3</span><button id="about">Assumptions &amp; interpretation ↗</button></footer>
+</main>
+<dialog id="guide"><div class="line"><h2>Reading the model</h2><button id="close" aria-label="Close">×</button></div>
+  <h3>Two ways to use a better tool</h3>
+  <p>Each release raises the science rate immediately. A separate decision makes it the developer of later upgrades. Only that decision incurs setup and an adoption wait.</p>
+  <p>A spends everything on science. B can upgrade, but the original tool builds every release. One may adopt one new developer. R may adopt repeatedly or never. All four choose when to stop. Select any comparison bar to inspect that policy.</p>
+  <h3>What counts as an improvement?</h3>
+  <p>R − B isolates the value of enabling recursion. The percentage divides by B. R can always copy B, so a tie is meaningful. It can hide savings that a locked wait offsets.</p>
+  <h3>Time and compute</h3>
+  <p>One active slot costs one unit. Science, work and setup share this resource. Validation consumes only time and allows science on the last release. Open waits also allow science. Locked waits block it. Development share divides work plus setup by the budget. Unused units can remain.</p>
+  <h3>Numerical assumptions</h3>
+  <p>Version i earns 1 + g · i per science slot. Developer m needs ⌈i² / (1 + η · m)⌉ units for job i. Validation choices give cumulative time 0, 2i or 5i². Jobs always succeed in sequence. Inputs are known. Incomplete tools have no final value.</p>
+  <p>Every row is an attainable combination. Multiple adoption paths can reach the same row. The timeline shows one earliest-work, latest-science schedule for each path. Slots start at 1. Scores use exact fractions. Output and percentages are rounded for display. Hover over a strategy to see its exact value.</p>
+  <p>All scenarios are synthetic. Adjusted inputs explore the same equations beyond the 7,290 reference settings. No conversion to GPU-hours has been measured.</p>
+  <a href="model.md" target="_blank" rel="noopener">View mathematical specification ↗</a>
+</dialog>
+</body></html>

@@ -1,0 +1,43 @@
+C=192, T=192, q=2, f=3, d=6, mode=open, eta=1, g=1, 6061 routes, A/B/One/R = 192/792/1056/1107
+  n=8, J=2, D=55, S=137, cuts=(2, 5)
+  n=8, J=3, D=53, S=139, cuts=(2, 4, 6)
+  Figure 1: all four schedules, release dates and tail slots verified
+  caps J<=2, D<=53, best=1088, witness n=7, J=2, D=43, cuts=(2, 4)
+C=231, T=231, q=2, f=1, d=3, mode=locked, eta=1, g=1, 58290 routes, A/B/One/R = 231/1026/1404/1540
+  n=9, J=3, D=59, S=163, cuts=(2, 4, 6)
+  n=9, J=3, D=59, S=163, cuts=(2, 4, 7)
+  n=10, J=3, D=72, S=150, cuts=(2, 4, 7)
+  n=10, J=4, D=69, S=150, cuts=(2, 4, 6, 8)
+C=232, T=232, q=2, f=1, d=3, mode=locked, eta=1, g=1, 58717 routes, A/B/One/R = 232/1032/1413/1551
+  n=10, J=3, D=72, S=151, cuts=(2, 4, 7)
+  n=10, J=4, D=69, S=151, cuts=(2, 4, 6, 8)
+  caps J<=3, D<=69, best=1550, witness n=9, J=3, D=59, cuts=(2, 4, 7)
+C=48, T=48, q=2, f=0, d=6, mode=locked, eta=1, g=1, 29 routes, A/B/One/R = 48/124/124/124
+  n=3, J=0, D=14, S=34, cuts=()
+  n=3, J=1, D=8, S=34, cuts=(1,)
+  n=3, J=1, D=8, S=34, cuts=(2,)
+C=65, T=65, q=0, f=2, d=20, mode=open, eta=1, g=1, 28 routes, A/B/One/R = 65/204/205/205
+  n=4, J=1, D=16, S=49, cuts=(2,)
+  n=4, J=1, D=20, S=45, cuts=(3,)
+C=14, T=17, q=0, f=1, d=3, mode=open, eta=1, g=1, 8 routes, A/B/One/R = 14/27/30/30
+  n=2, J=1, D=4, S=10, cuts=(1,)
+C=17, T=17, q=0, f=1, d=3, mode=open, eta=1, g=1, 8 routes, A/B/One/R = 17/36/36/36
+  n=2, J=0, D=5, S=12, cuts=()
+  n=2, J=1, D=4, S=13, cuts=(1,)
+C=14, T=17, q=0, f=1, d=3, mode=locked, eta=1, g=1, 8 routes, A/B/One/R = 14/27/30/30
+  n=2, J=1, D=4, S=10, cuts=(1,)
+C=17, T=17, q=0, f=1, d=3, mode=locked, eta=1, g=1, 8 routes, A/B/One/R = 17/36/36/36
+  n=2, J=0, D=5, S=12, cuts=()
+C=65, T=65, q=0, f=2, d=20, mode=open, eta=1, g=1, multiplier=1, conflicts (left,right] = [(180, 200)]
+C=109, T=109, q=0, f=0, d=0, mode=open, eta=1, g=1/9, multiplier=9, conflicts (left,right] = [(1080, 1144), (1166, 1235), (1236, 1261), (1287, 1288)]
+  Appendix A, cap values L_0 to L_4: [1144, 1235, 1261, 1288, 1316]
+C=192, T=192, q=0, f=0, d=24, mode=open, eta=1, g=1, multiplier=1, conflicts (left,right] = [(382, 543), (561, 828), (842, 943), (954, 1031), (1034, 1064), (1088, 1095)]
+Theorem 1: joint bounds verified for every increment in each replayed calendar.
+7290 matched settings. 4860 with positive transfer.
+Counts {'conflict': 38, 'controls': 2430, 'multiple': 98, 'patterns': 9028, 'repeated': 755, 'strict_conflict': 14, 'triples': 7849, 'wins': 1816}
+Minimum J among strict wins (1, 2, 3+) 1061 434 321
+Mean (R-B)/B 6.769766%
+Mean (R-One)/B 1.383247%
+aeaf74566c39c377bba33ac0b7001168d80fb01e437c7ab61491909b51bf8953 settings.csv
+d24f1f8cad17cce5cde2dca612bc870e335a5f8431af2a6a9a926a6450c058a5 patterns.csv
+PASS
