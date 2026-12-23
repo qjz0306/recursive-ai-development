@@ -5,8 +5,7 @@ colorFrom: blue
 colorTo: indigo
 sdk: static
 license: mit
-app_file: dist/index.html
-app_build_command: npm ci --ignore-scripts && npm run build
+app_file: index.html
 fullWidth: true
 short_description: Compare four ways to allocate limited time and compute.
 tags:
@@ -41,5 +40,9 @@ python -m http.server 7860 --bind 127.0.0.1 --directory dist
 ```
 
 Open http://127.0.0.1:7860/ in a browser. Do not open the HTML as a file. To check all reference rows in WebAssembly run `node verify.mjs ../recursive-ai-development/results` with the companion repository alongside this one. [Runtime notices](THIRD_PARTY.md).
+
+## Publish a static copy
+
+Build locally with the commands above. Copy the contents of `dist/` into the root of the exported Space alongside its source files, preserving the `runtime/` and `notices/` folders. Keep `node_modules/` and the build folder itself out of the upload. The Space serves the root `index.html` directly without a hosted build. `SOURCE.sha256` covers the exported sources and license notices. Rebuild the generated assets from the locked npm dependencies.
 
 **Research basis** · Jinze Qu, *When Should AI Tools Build Their Successors? The Value of Recursive Development Under Time and Compute Limits*, working paper v3, 2026. Submitted to Journal of Scheduling. No claim of acceptance. The study and implementation used substantial AI assistance.

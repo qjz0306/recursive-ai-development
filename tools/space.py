@@ -49,7 +49,9 @@ if __name__ == "__main__":
                 raise SystemExit("Space drift: " + name)
     if args.check:
         card = files["README.md"].decode()
-        for required in ("sdk: static", "app_file: dist/index.html", "app_build_command:"):
+        if "app_build_command:" in card:
+            raise SystemExit("Build locally before uploading the Space")
+        for required in ("sdk: static", "app_file: index.html"):
             if required not in card:
                 raise SystemExit("Space metadata missing " + required)
     print("Space inventory OK", len(files), "files")
